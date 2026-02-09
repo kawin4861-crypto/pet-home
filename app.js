@@ -96,3 +96,16 @@ function deletePet(index) {
     localStorage.setItem("pets", JSON.stringify(pets));
     loadManage();
 }
+fetch("api/get_pets.php")
+.then(res => res.json())
+.then(data => {
+    data.forEach(pet => {
+        // แสดงข้อมูลลงหน้าเว็บ
+    });
+});
+const formData = new FormData(form);
+fetch("api/add_pet.php", {
+    method: "POST",
+    body: formData
+});
+
